@@ -1,0 +1,5 @@
+USE `latihan 3a`;
+SHOW TABLES;
+SHOW COLUMNS FROM `buku`;
+SHOW COLUMNS FROM `loans`;
+SHOW COLUMNS FROM `user`;
